@@ -222,7 +222,7 @@ Bod 18 nanovo formuluje § 13 o uskutočnení príkazu na zaistenie justičným 
 
 Bod 26 vkladá prechodné ustanovenie § 26: na konania o príkaze na zaistenie majetku alebo dôkazov, ktoré sa začali pred 15. októbrom 2017, sa použijú ustanovenia v znení účinnom do 14. októbra 2017. Rozhodujúci je teda dátum začatia konania. Bod 27 nahrádza prílohu č. 2 novým znením; v zdroji je táto príloha dostupná len ako samostatný súbor („Prevziať prílohu“), preto jej obsah komentár nevykladá.
 
-Príklad: Príkaz na zaistenie dôkazov doručený na Slovensko 10. októbra 2017 sa dokončí podľa zákona č. 650/2005 Z. z. v pôvodnom znení; príkaz na rovnaký účel doručený po 15. októbri 2017 musí mať formu európskeho vyšetrovacieho príkazu.
+Príklad: Príkaz na zaistenie dôkazov doručený na Slovensko 10. októbra 2017 sa dokončí podľa zákona č. 650/2005 Z. z. v pôvodnom znení; príkaz na rovnaký účel, ktorého konanie sa začalo 15. októbra 2017 alebo neskôr, musí mať formu európskeho vyšetrovacieho príkazu.
 
 ### Čl. IV
 
