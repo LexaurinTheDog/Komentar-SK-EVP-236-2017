@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 236/2017 Z. z. o európskom vyšetrovacom príkaze v trestných veciach a o zmene a doplnení niektorých zákonov
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 167/2026 Z. z.; komentované znenie je účinné do 31. 12. 2027. Po tomto dni komentár zachytáva už len predchádzajúci právny stav.
+
 > **Téma:** Zákon č. 236/2017 Z. z. upravuje postup slovenských orgánov pri vydávaní a vykonávaní európskeho vyšetrovacieho príkazu — jednotného nástroja justičnej spolupráce v trestných veciach, ktorým jeden členský štát Európskej únie žiada iný o vykonanie vyšetrovacieho úkonu na získanie dôkazu. Zákon preberá smernicu Európskeho parlamentu a Rady 2014/41/EÚ a vo vzťahoch medzi členskými štátmi nahrádza príslušné časti dohovorov o vzájomnej pomoci v trestných veciach.
 
 ## Základné údaje

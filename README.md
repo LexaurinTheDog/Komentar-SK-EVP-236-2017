@@ -7,6 +7,8 @@ Odborný komentár k slovenskému zákonu, ktorým sa do vnútroštátneho práv
 - **Zdroj:** [slov-lex.sk — znenie 20230601](https://static.slov-lex.sk/static/SK/ZZ/2017/236/20230601.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2017/236/ZZ_2017_236_20230601.pdf).
 - **Budúce znenia:** ku dňu spracovania (9. 12. 2026) Slov-Lex neeviduje žiadne budúce znenie.
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 167/2026 Z. z.; komentované znenie je účinné do 31. 12. 2027. Po tomto dni komentár zachytáva už len predchádzajúci právny stav.
+
 ## Obsah
 
 Pozri [INDEX.md](INDEX.md) — prehľad kapitol. Systematika zákona a členenie komentára sú opísané v [00-uvod.md](00-uvod.md).
