@@ -35,7 +35,7 @@ Spolu 51 jednotiek. Každá jednotka obsahuje doslovné znenie a výklad; pozná
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256. Výklad vychádza zo samotného textu zákona, z poznámok pod čiarou a z predpisov, na ktoré zákon výslovne odkazuje (najmä Trestný poriadok), bez použitia komerčných právnych databáz. Príklady sú fiktívne. **Judikatúra nie je súčasťou tejto verzie.** Prílohy č. 2 až 4 sú v zdroji dostupné len ako samostatné súbory formulárov, preto komentár vysvetľuje ich funkciu, nie jednotlivé oddiely.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256. Výklad vychádza zo samotného textu zákona, z poznámok pod čiarou a z predpisov, na ktoré zákon výslovne odkazuje (najmä Trestný poriadok), bez použitia komerčných právnych databáz. Príklady sú fiktívne. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Prílohy č. 2 až 4 sú v zdroji dostupné len ako samostatné súbory formulárov, preto komentár vysvetľuje ich funkciu, nie jednotlivé oddiely.
 
 ## Licencia
 

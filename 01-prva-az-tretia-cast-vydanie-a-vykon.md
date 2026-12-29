@@ -178,6 +178,12 @@ Odsek 5 odkazuje na spôsob zasielania podľa § 39 a odsek 6 ukladá vydávajú
 
 Príklad: Sudca vydá príkaz na výsluch svedka v inom štáte, ale neuvedie opis skutku. Vykonávajúci orgán môže príkaz považovať za neúplný a žiadať doplnenie, čím sa vybavenie oneskorí.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/6/2025](https://obcan.justice.sk/content/public/item/f6756e74-dc49-450a-bd75-9eabbf241fd0) — 8. 12. 2025, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-6-2025.md)
+  > „V situácii, kedy je európsky vyšetrovací príkaz vypracovaný, zmyslom pribratia prekladateľa je len zabezpečenie cudzojazyčnej verzie tohto príkazu … Po doručení prekladu zostáva už len zaslať európsky vyšetrovací príkaz do iného členského štátu (§ 6 ods. 5 cit. zák.), teda dať ho na poštu alebo ho inak vypraviť (§ 39 cit. zák.). Podľa súdu ide už len o administratívnu povinnosť príslušného orgánu, ktorý ho vydal (v prípravnom konaní prokurátora, porov. § 5 ods. 1 cit. zák.), pretože dôvodnosť a správnosť samotného európskeho vyšetrovacieho príkazu už boli posúdené. Jej splnenie tak možno vyžadovať v rádoch dní, najviac jedného týždňa.“
+  *Poznámka:* Rozhodnutie disciplinárneho senátu NSS SR; vykladá § 6 ods. 5 a 6 (preklad a zaslanie príkazu).
+
 #### TRETIA ČASŤ — POSTUP SLOVENSKÝCH ORGÁNOV AKO VYKONÁVAJÚCICH JUSTIČNÝCH ORGÁNOV
 
 ### § 7 — Príslušnosť
