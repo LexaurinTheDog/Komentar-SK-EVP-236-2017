@@ -184,6 +184,8 @@ Príklad: Sudca vydá príkaz na výsluch svedka v inom štáte, ale neuvedie op
   > „V situácii, kedy je európsky vyšetrovací príkaz vypracovaný, zmyslom pribratia prekladateľa je len zabezpečenie cudzojazyčnej verzie tohto príkazu … Po doručení prekladu zostáva už len zaslať európsky vyšetrovací príkaz do iného členského štátu (§ 6 ods. 5 cit. zák.), teda dať ho na poštu alebo ho inak vypraviť (§ 39 cit. zák.). Podľa súdu ide už len o administratívnu povinnosť príslušného orgánu, ktorý ho vydal (v prípravnom konaní prokurátora, porov. § 5 ods. 1 cit. zák.), pretože dôvodnosť a správnosť samotného európskeho vyšetrovacieho príkazu už boli posúdené. Jej splnenie tak možno vyžadovať v rádoch dní, najviac jedného týždňa.“
   *Poznámka:* Rozhodnutie disciplinárneho senátu NSS SR; vykladá § 6 ods. 5 a 6 (preklad a zaslanie príkazu).
 
+**Čas na odoslanie po doručení prekladu.** V bode 83 rozhodnutia 31D/6/2025 senát výslovne uviedol, že zákon na odoslanie neurčuje konkrétnu lehotu. Týždeň bol mierou primeranosti v posudzovanej veci. Dôvodnosť a správnosť príkazu už boli posúdené a po doručení prekladu zostávalo príkaz iba vypraviť. Preklad bol doručený 23. júna 2023 a podľa senátu mal prokurátor príkaz odoslať do 30. júna 2023. Odoslanie až 24. februára 2025 posúdil ako porušenie povinnosti konať bez prieťahov. Omeškaním s rozhodnutím o odmene prekladateľky sa senát zaoberal osobitne v bode 84. (ECLI:SK:NSSSR:2025:9625200183.8)
+
 #### TRETIA ČASŤ — POSTUP SLOVENSKÝCH ORGÁNOV AKO VYKONÁVAJÚCICH JUSTIČNÝCH ORGÁNOV
 
 ### § 7 — Príslušnosť
